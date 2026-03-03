@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <h1 align="center">Hey there, I'm Prabal Gautam 👋</h1>
 
 <p align="center">
@@ -66,15 +64,6 @@
 - 🤖 **LLM-Powered FIX Diagnostics** — RAG pipeline with Gemini, Qdrant & Postgres for auto-diagnosing erroneous FIX messages with 90%+ accuracy
 - 📄 **Automated FIX Dictionary Generation** — LLM-based PDF extraction service that slashed broker dictionary creation time by ~96%
 - 📨 **Event-Driven Ingestion Pipeline** — RabbitMQ-backed service with competing consumers, parsing 100K+ FIX messages per job
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-HANDLE&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-HANDLE&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
 
 ---
 
